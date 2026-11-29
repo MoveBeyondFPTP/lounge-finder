@@ -122,7 +122,14 @@ def main():
         print(f"Wikidata added {len(extra)} airport websites")
         with open(SITES, "w") as f: json.dump(sites, f, indent=0, sort_keys=True)
 
-    todo = [(c, sites[c]) for c in targets if c in sites]
+    def names_other_airport(c, url):
+        # A website like dfwairport.com listed for a different airport is a data error; skip it.
+        host = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
+        m = re.match(r"(?:fly)?([a-z]{3})(?:airport|\.)", host)
+        return bool(m and m.group(1) != c.lower() and m.group(1).upper() in us)
+    skipped = [c for c in targets if c in sites and names_other_airport(c, sites[c])]
+    if skipped: print("Skipping airports whose website belongs to another airport:", skipped)
+    todo = [(c, sites[c]) for c in targets if c in sites and c not in skipped]
     results = {}
     with cf.ThreadPoolExecutor(max_workers=16) as ex:
         futs = {ex.submit(scan_airport, c, s): c for c, s in todo}
@@ -160,8 +167,6 @@ def main():
         entry["misses"] = misses
         scan["airports"][c] = entry
 
-    for a in added:
-        rules["airports"].setdefault(a["airport"], us.get(a["airport"], a["airport"]))
     if added or removed:
         parts = [f'{a["airport"]}: {a["name"]}' for a in added]
         txt = []

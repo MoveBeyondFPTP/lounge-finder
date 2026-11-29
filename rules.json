@@ -53,12 +53,7 @@
   "TPA": "Tampa",
   "ANC": "Anchorage",
   "RNO": "Reno-Tahoe",
-  "SAT": "San Antonio",
-  "DJT": "President Donald J. Trump International Airport",
-  "JAX": "Jacksonville International Airport",
-  "MEM": "Frederick W. Smith International Airport",
-  "MKE": "General Mitchell International Airport",
-  "KVL": "Kivalina Airport"
+  "SAT": "San Antonio"
  },
  "lounges": [
   {
@@ -1073,50 +1068,14 @@
    "location": "Concourse A expansion, mezzanine level",
    "status": "opening",
    "note": "Announced January 2026; no opening date yet."
-  },
-  {
-   "airport": "KVL",
-   "network": "admirals",
-   "name": "Admirals Club",
-   "location": "See the airport's website for the location",
-   "status": "open",
-   "source": "airport-site",
-   "sourceUrl": "http://www.dfwairport.com/explore/lounges/",
-   "note": "Found on the airport's website; confirm the details there."
-  },
-  {
-   "airport": "KVL",
-   "network": "amexpartner",
-   "name": "Plaza Premium Lounge",
-   "location": "See the airport's website for the location",
-   "status": "open",
-   "source": "airport-site",
-   "sourceUrl": "http://www.dfwairport.com/explore/lounges/",
-   "note": "Found on the airport's website; confirm the details there."
-  },
-  {
-   "airport": "KVL",
-   "network": "skyclub",
-   "name": "Delta Sky Club",
-   "location": "See the airport's website for the location",
-   "status": "open",
-   "source": "airport-site",
-   "sourceUrl": "http://www.dfwairport.com/explore/lounges/",
-   "note": "Found on the airport's website; confirm the details there."
-  },
-  {
-   "airport": "KVL",
-   "network": "united_club",
-   "name": "United Club",
-   "location": "See the airport's website for the location",
-   "status": "open",
-   "source": "airport-site",
-   "sourceUrl": "http://www.dfwairport.com/explore/lounges/",
-   "note": "Found on the airport's website; confirm the details there."
   }
  ],
  "meta": {
   "changelog": [
+   {
+    "date": "2026-11-29",
+    "text": "Removed lounges wrongly listed at Kivalina, Alaska (KVL); they belonged to Dallas–Fort Worth. Added a heads-up about Priority Pass fee changes on January 6, 2027. No other rule changes."
+   },
    {
     "date": "2026-11-03",
     "text": "Added from airport websites: KVL: Admirals Club; KVL: Plaza Premium Lounge; KVL: Delta Sky Club; KVL: United Club."
@@ -1170,7 +1129,7 @@
    "Delta One: from Jan 19, 2027, Delta One Basic fares lose lounge access; the app has no field to exclude a fare type for this network."
   ],
   "nextCheck": "Every Monday (full check on the first Monday of the month)",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-11-29",
   "updatedBy": "Weekly research"
  },
  "networks": {
@@ -1767,9 +1726,15 @@
     "venturex_biz": "2 guests free."
    },
    "name": "Priority Pass lounge",
-   "notices": [],
+   "notices": [
+    "From January 6, 2027: the standard Priority Pass guest and visit fee rises from $35 to $38, and Prestige memberships bought directly are capped at 20 visits a year. Card-issued memberships may follow; check your card's terms."
+   ],
    "operator": "Priority Pass",
    "sources": [
+    {
+     "title": "The Points Party: Priority Pass price increase and Prestige cap (Jan 2027)",
+     "url": "https://thepointsparty.com/articles/priority-pass-price-increase-prestige-visit-cap-january-2027"
+    },
     {
      "title": "The Points Party: Priority Pass lounges by airport",
      "url": "https://thepointsparty.com/loyalty-programs/lounges/priority-pass"
@@ -1781,10 +1746,6 @@
     {
      "title": "Upgraded Points: Venture X Business loses Priority Pass restaurants",
      "url": "https://upgradedpoints.com/news/capital-one-venture-x-business-loses-priority-pass-restaurants/"
-    },
-    {
-     "title": "Chase: Sapphire Lounge network",
-     "url": "https://www.chase.com/sapphire-cards/lounges"
     }
    ],
    "unverified": [

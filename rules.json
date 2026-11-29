@@ -1074,6 +1074,10 @@
   "changelog": [
    {
     "date": "2026-11-29",
+    "text": "Capital One Lounges and Landings now explain how to check the wait and join the waitlist in the Capital One app."
+   },
+   {
+    "date": "2026-11-29",
     "text": "Removed lounges wrongly listed at Kivalina, Alaska (KVL); they belonged to Dallas–Fort Worth. Added a heads-up about Priority Pass fee changes on January 6, 2027. No other rule changes."
    },
    {
@@ -1328,6 +1332,10 @@
     {
      "title": "AwardWallet: Capital One lounges",
      "url": "https://awardwallet.com/credit-cards/capital-one-rewards/capital-one-airport-lounges/"
+    },
+    {
+     "title": "Capital One: Lounge digital waitlist",
+     "url": "https://www.capitalone.com/travel/tips-and-planning/articles/capital-one-lounge-digital-waitlist"
     }
    ],
    "unverified": [],
@@ -1353,7 +1361,8 @@
      "infantUnder": 2,
      "infantSure": true
     }
-   }
+   },
+   "waitlist": "Before you walk over, open the Capital One Mobile app (signed in), tap Travel, then Lounges, and pick this location to see how busy it is and the current wait. If there's a waitlist, enter your name, phone number and party size (up to 6) and slide to join; your estimated wait shows on the location page. You'll get a text when it's your turn: go to the front desk within the grace period. You can also join the waitlist at the desk."
   },
   "capone_landing": {
    "arrivals": false,
@@ -1382,6 +1391,10 @@
     {
      "title": "AwardWallet: Capital One lounges",
      "url": "https://awardwallet.com/credit-cards/capital-one-rewards/capital-one-airport-lounges/"
+    },
+    {
+     "title": "Capital One: Lounge digital waitlist",
+     "url": "https://www.capitalone.com/travel/tips-and-planning/articles/capital-one-lounge-digital-waitlist"
     }
    ],
    "unverified": [],
@@ -1407,7 +1420,8 @@
      "infantUnder": 2,
      "infantSure": true
     }
-   }
+   },
+   "waitlist": "Before you walk over, open the Capital One Mobile app (signed in), tap Travel, then Lounges, and pick this location to see how busy it is and the current wait. If there's a waitlist, enter your name, phone number and party size (up to 6) and slide to join; your estimated wait shows on the location page. You'll get a text when it's your turn: go to the front desk within the grace period. You can also join the waitlist at the desk. Some Landings, like Washington Reagan National (DCA), also take reservations in the app."
   },
   "centurion": {
    "arrivals": false,

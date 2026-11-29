@@ -582,6 +582,7 @@ function card(o){
     if(o.bring&&o.bring.length){ body.appendChild(h("div",{class:"lbl"},"What to bring")); body.appendChild(h("div",{class:"chips"},o.bring.map(b=>chip(b)))); }
     if(o.limits&&o.limits.length){ body.appendChild(h("div",{class:"lbl"},"Limits")); body.appendChild(h("ul",{class:"limits"},o.limits.map(l=>h("li",null,l)))); }
     if(o.guests&&!gv){ body.appendChild(h("div",{class:"guests"},h("b",null,"Guests: "),o.guests)); }
+    if(n&&typeof n.waitlist==="string"&&n.waitlist) body.appendChild(h("div",{class:"guests"},h("b",null,"If it's full: "),n.waitlist));
     if(o.link) body.appendChild(h("a",{href:o.link,target:"_blank",rel:"noopener"},"Find Priority Pass venues ↗"));
     if(o.siteUrl) body.appendChild(h("a",{href:o.siteUrl,target:"_blank",rel:"noopener"},"See it on the airport's website ↗"));
   }

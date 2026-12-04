@@ -25,6 +25,21 @@
    "removed": [
     "Emirates Opens a Temporary First Class Lounge in Dubai as Its $109 Million Lounge Overhaul Begins"
    ]
+  },
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-04T20:46Z",
+   "added": [
+    "Aer Lingus Opens a 4,500-Square-Foot Lounge at JFK Terminal 6 on December 3",
+    "Lufthansa Group Will Open a 21,500-Square-Foot Flagship Lounge at JFK Terminal 6 in Q2 2027"
+   ],
+   "removed": [
+    "Chase Sapphire Reserve Offer: Spend $250 at SimpliSafe, Get $250 Back"
+   ]
   }
  ]
 }

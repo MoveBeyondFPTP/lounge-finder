@@ -40,6 +40,20 @@
    "removed": [
     "Chase Sapphire Reserve Offer: Spend $250 at SimpliSafe, Get $250 Back"
    ]
+  },
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-05T20:25Z",
+   "added": [
+    "Priority Pass Guest Visit Fee Rises From $35 to $38 on January 6, 2027"
+   ],
+   "removed": [
+    "Cathay Pacific Opens Its First New York Lounge at JFK Terminal 6 on December 15"
+   ]
   }
  ]
 }

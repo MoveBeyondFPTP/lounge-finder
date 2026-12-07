@@ -176,6 +176,14 @@ const RULES = {
   polaris(f){
     const n=NET("polaris"); const partnerBiz=arr(n.partnerBusinessAirlines);
     const ok = f.intl && ((f.airline==="UA"&&premium(f)) || (f.alliance==="star"&&f.cabin==="first") || (partnerBiz.includes(f.airline)&&f.cabin==="business"));
+    // United sells Polaris business on a few domestic routes (e.g. Newark-LA/SF, Chicago/Newark-Hawaii); those passengers get Polaris lounges too.
+    const domPolaris = !f.intl && f.airline==="UA" && premium(f) && arr(n.domesticPolarisAirports).includes(f.airport);
+    if(domPolaris){
+      const a=noArrive(f,n); if(a&&!n.arrivals) return a;
+      return done(n,{gk:"ticket",status:"warn",why:"Maybe: only if your flight is sold as United Polaris business"+(n.domesticPolarisRoutes?" ("+n.domesticPolarisRoutes+")":""),
+        bring:[B.pass("Same-day United Polaris boarding pass"),B.id()],
+        limits:["Polaris Base fares get the United Club instead."],guests:"No guests."});
+    }
     if(!ok) return {status:"no",why:"Only for long-haul international business or first",
       fix:(has("united_club_mem")||has("united_club_card")||profile.status.star==="gold")?"United Club memberships, the Club card and Star Gold status don't get you into Polaris lounges.":"Book United Polaris business on a long-haul international flight."};
     if(f.dir==="arrive"&&!n.arrivals) return {status:"no",why:"Not open to arriving passengers",fix:""};

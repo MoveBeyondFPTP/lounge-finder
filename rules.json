@@ -143,7 +143,7 @@
   },
   {
    "airport": "DEN",
-   "location": "",
+   "location": "Concourse A, 4th floor",
    "network": "skyclub"
   },
   {
@@ -1058,9 +1058,9 @@
   {
    "airport": "LAX",
    "network": "sapphire",
-   "location": "Tom Bradley International Terminal, concourse level",
+   "location": "Tom Bradley International Terminal, near Gate 148 (West Gates)",
    "status": "opening",
-   "note": "Not open yet. It was expected around September 2026; no new date announced."
+   "note": "Not open yet; Chase hasn't announced an opening date."
   },
   {
    "airport": "CLT",
@@ -1072,6 +1072,10 @@
  ],
  "meta": {
   "changelog": [
+   {
+    "date": "2026-12-07",
+    "text": "United Polaris business on domestic routes (Newark–LA/SF, Chicago/Newark–Hawaii) now shows Polaris Lounge access. Denver's Delta Sky Club is on Concourse A, 4th floor. All networks re-checked; no other rule changes."
+   },
    {
     "date": "2026-11-29",
     "text": "Capital One Lounges and Landings now explain how to check the wait and join the waitlist in the Capital One app."
@@ -1133,7 +1137,7 @@
    "Delta One: from Jan 19, 2027, Delta One Basic fares lose lounge access; the app has no field to exclude a fare type for this network."
   ],
   "nextCheck": "Every Monday (full check on the first Monday of the month)",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-07",
   "updatedBy": "Weekly research"
  },
  "networks": {
@@ -1152,16 +1156,12 @@
    "sources": [
     {
      "title": "American Airlines: Admirals Club access",
-     "url": "https://www.aa.com/i18n/travel-info/clubs/admirals-club-access.html"
-    },
-    {
-     "title": "American Airlines: Admirals Club access",
      "url": "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html"
     }
    ],
    "statusInternationalOnly": true,
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "membership": {
      "free": 2,
@@ -1258,7 +1258,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "membership": {
      "free": 2,
@@ -1339,7 +1339,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "card": {
      "free": 0,
@@ -1398,7 +1398,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "card": {
      "free": 0,
@@ -1463,7 +1463,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "plat": {
      "free": 0,
@@ -1549,7 +1549,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "ticket": {
      "free": 0,
@@ -1581,11 +1581,11 @@
    "sources": [
     {
      "title": "American Airlines: Flagship lounge",
-     "url": "https://www.aa.com/i18n/travel-info/clubs/flagship-lounge.html"
+     "url": "https://www.aa.com/web/i18n/travel-info/clubs/flagship-lounge.html"
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "statusTiers": [
     "sapphire",
     "emerald"
@@ -1667,6 +1667,10 @@
    ],
    "sources": [
     {
+     "title": "One Mile at a Time: United Polaris business on domestic flights",
+     "url": "https://onemileatatime.com/news/united-polaris-business-class-domestic-flights/"
+    },
+    {
      "title": "Prince of Travel: United restricts Polaris access for partners",
      "url": "https://princeoftravel.com/news/united-restricts-polaris-lounge-access-star-alliance/"
     },
@@ -1678,7 +1682,7 @@
    "unverified": [
     "Arrivals access for United Polaris passengers"
    ],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "ticket": {
      "free": 0,
@@ -1710,7 +1714,16 @@
      "infantUnder": 2,
      "infantSure": false
     }
-   }
+   },
+   "domesticPolarisAirports": [
+    "EWR",
+    "LAX",
+    "SFO",
+    "ORD",
+    "HNL",
+    "OGG"
+   ],
+   "domesticPolarisRoutes": "Newark–Los Angeles/San Francisco, or Chicago/Newark–Honolulu/Maui"
   },
   "prioritypass": {
    "cards": [
@@ -1766,7 +1779,7 @@
     "Amex Priority Pass guest allowance",
     "Venue names at some airports"
    ],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "scannedAirports": [
     "ANC",
     "ATL",
@@ -2003,7 +2016,7 @@
     }
    ],
    "unverified": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "guestPolicies": {
     "card": {
      "free": 2,
@@ -2051,13 +2064,17 @@
     {
      "title": "The Points Guy: Sky Club restrictions in effect",
      "url": "https://thepointsguy.com/news/delta-air-lines-sky-club-restrictions-in-effect"
+    },
+    {
+     "title": "Delta News Hub: New Delta Sky Club at Denver",
+     "url": "https://news.delta.com/stunning-delta-sky-club-opens-denver-international-airport-bringing-colorados-beauty-indoors"
     }
    ],
    "unlimitedAfterSpend": "$75k",
    "unverified": [
     "Whether arrival access covers international arrivals"
    ],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "visitsPlatinum": 10,
    "visitsReserve": 15,
    "arrivalNote": "Arriving: open after a Delta flight with a membership or Amex card. With an Amex card it uses one of your yearly visits.",
@@ -2203,7 +2220,7 @@
     "Arrival access for members and cardholders (based on United's 2016 clarification)",
     "Star Alliance Gold from partner airlines on domestic United flights"
    ],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "arrivalsForMembers": true,
    "guestsAllAccess": "Up to 2 adult guests, or 1 adult plus your children under 18 (All Access).",
    "guestPolicies": {
@@ -2305,7 +2322,7 @@
     "Can refuse entry when full."
    ],
    "notices": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "unverified": [
     "Guest rules",
     "Time limits"
@@ -2347,7 +2364,7 @@
     "Can refuse entry when full."
    ],
    "notices": [],
-   "verified": "2026-11-02",
+   "verified": "2026-12-07",
    "unverified": [
     "All Access partner-lounge access on domestic United itineraries",
     "Star Alliance Lounge LAX admission on domestic flights"

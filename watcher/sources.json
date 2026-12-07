@@ -20,14 +20,14 @@
   "networks": [
    "admirals"
   ],
-  "url": "https://www.aa.com/i18n/travel-info/clubs/admirals-club-access.html"
+  "url": "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html"
  },
  {
   "id": "aa-flagship",
   "networks": [
    "flagship"
   ],
-  "url": "https://www.aa.com/i18n/travel-info/clubs/flagship-lounge.html"
+  "url": "https://www.aa.com/web/i18n/travel-info/clubs/flagship-lounge.html"
  },
  {
   "id": "united-club-access",

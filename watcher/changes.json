@@ -1,3 +1,20 @@
 {
- "pending": []
+ "pending": [
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-08T01:56Z",
+   "added": [
+    "Chase Sapphire Lounge at DFW: What's Inside and Who Gets In",
+    "What Exclusive Access Does the Chase Sapphire Reserve Unlock?"
+   ],
+   "removed": [
+    "Aer Lingus Opens a 4,500-Square-Foot Lounge at JFK Terminal 6 on December 3",
+    "Lufthansa Group Will Open a 21,500-Square-Foot Flagship Lounge at JFK Terminal 6 in Q2 2027"
+   ]
+  }
+ ]
 }

@@ -3,33 +3,31 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "ef1f9492b720173a",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 86,
   "networks": [
    "admirals"
   ],
-  "note": "Could not download: HTTP Error 403: Forbidden. Claude checks it instead.",
-  "status": "blocked",
+  "status": "ok",
   "url": "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html"
  },
  "aa-flagship": {
   "baseline": "2026-10-26T03:15Z",
   "hash": "d2bef4cacd1fdc36",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 69,
   "networks": [
    "flagship"
   ],
-  "note": "Could not download: HTTP Error 403: Forbidden. Claude checks it instead.",
-  "status": "blocked",
+  "status": "ok",
   "url": "https://www.aa.com/web/i18n/travel-info/clubs/flagship-lounge.html"
  },
  "admirals-guide": {
   "baseline": "2026-10-26T03:15Z",
   "hash": "57cbdc8526467970",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 130,
   "networks": [
    "admirals",
@@ -42,7 +40,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "ff1868a63287a4ed",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 136,
   "networks": [
    "starpartner"
@@ -54,7 +52,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "283eb0bf53d60a2f",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 368,
   "networks": [
    "prioritypass",
@@ -67,7 +65,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "3c555e13dca756b5",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 56,
   "networks": [
    "alaska"
@@ -92,7 +90,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "0bb42898f3779fce",
   "lastChanged": "2026-11-12T19:52Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 32,
   "networks": [
    "centurion",
@@ -105,7 +103,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "0d405bdb9d16679d",
   "lastChanged": "2026-11-10T19:41Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 169,
   "networks": [
    "skyclub",
@@ -134,7 +132,7 @@
   ],
   "hash": "2fa6f2e6a52c879f",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 263,
   "networks": [
    "prioritypass"
@@ -144,9 +142,9 @@
  },
  "sapphire-lounges": {
   "baseline": "2026-10-26T03:15Z",
-  "hash": "21d2ba8587d52bf4",
-  "lastChanged": "2026-12-11T05:49Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "hash": "1e8d2d4912fc90ba",
+  "lastChanged": "2026-12-12T05:50Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 56,
   "networks": [
    "sapphire"
@@ -155,20 +153,20 @@
   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access"
  },
  "united-club-access": {
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "networks": [
    "united_club",
    "polaris"
   ],
-  "note": "Could not download: The read operation timed out. Claude checks it instead.",
-  "status": "blocked",
+  "note": "Page loaded but had almost no readable text (it may need a full browser). Claude checks it instead.",
+  "status": "unreadable",
   "url": "https://www.united.com/UnitedClubAccess"
  },
  "united-club-guide": {
   "baseline": "2026-10-26T03:15Z",
   "hash": "4f924f27b562a750",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-11T05:49Z",
+  "lastChecked": "2026-12-12T05:50Z",
   "lines": 114,
   "networks": [
    "united_club",

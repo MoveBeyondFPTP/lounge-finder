@@ -1,3 +1,21 @@
 {
- "pending": []
+ "pending": [
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-15T10:02Z",
+   "added": [
+    "Which UK Airport Restaurants Take Priority Pass, and Do U.S. Cards Work?",
+    "United Opens Its Largest SFO Club in Terminal 2 With an Outdoor Terrace",
+    "Can You Use Avios to Get Into a British Airways Lounge?"
+   ],
+   "removed": [
+    "How Do You Use the Chase Sapphire Reserve's $300 StubHub Credit?",
+    "How Do You Get Into Alaska Airlines Lounges? Membership, Day Passes, Cards, Status and Tickets"
+   ]
+  }
+ ]
 }

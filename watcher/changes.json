@@ -32,6 +32,19 @@
     "United Opens Its Largest SFO Club in Terminal 2 With an Outdoor Terrace",
     "Can You Use Avios to Get Into a British Airways Lounge?"
    ]
+  },
+  {
+   "source": "airport-websites",
+   "networks": [
+    "amexpartner"
+   ],
+   "url": "",
+   "detected": "2026-12-18T15:56Z",
+   "added": [
+    "GEG Escape Lounge: \"New Escape Lounge Coming to Spokane International Airport\" (https://spokaneairports.net/)"
+   ],
+   "removed": [],
+   "note": "New lounges found on airport websites and added automatically. Check each is real and current, fill in the location, or remove it."
   }
  ]
 }

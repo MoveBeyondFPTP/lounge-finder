@@ -1068,10 +1068,24 @@
    "location": "Concourse A expansion, mezzanine level",
    "status": "opening",
    "note": "Announced January 2026; no opening date yet."
+  },
+  {
+   "airport": "GEG",
+   "network": "amexpartner",
+   "name": "Escape Lounge",
+   "location": "See the airport's website for the location",
+   "status": "open",
+   "source": "airport-site",
+   "sourceUrl": "https://spokaneairports.net/",
+   "note": "Found on the airport's website; confirm the details there."
   }
  ],
  "meta": {
   "changelog": [
+   {
+    "date": "2026-12-18",
+    "text": "Added from airport websites: GEG: Escape Lounge."
+   },
    {
     "date": "2026-12-07",
     "text": "United Polaris business on domestic routes (Newark–LA/SF, Chicago/Newark–Hawaii) now shows Polaris Lounge access. Denver's Delta Sky Club is on Concourse A, 4th floor. All networks re-checked; no other rule changes."

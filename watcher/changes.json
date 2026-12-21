@@ -1,3 +1,17 @@
 {
- "pending": []
+ "pending": [
+  {
+   "source": "airport-websites",
+   "networks": [
+    "skyclub"
+   ],
+   "url": "",
+   "detected": "2026-12-21T19:26Z",
+   "added": [
+    "PIH Delta Sky Club: \"Delta Sky Club\u00ae\" (https://www.iflypocatello.com/passenger-information/airline-information/flight-status/)"
+   ],
+   "removed": [],
+   "note": "New lounges found on airport websites and added automatically. Check each is real and current, fill in the location, or remove it."
+  }
+ ]
 }

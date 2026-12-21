@@ -1085,10 +1085,24 @@
    "source": "airport-site-verified",
    "sourceUrl": "https://spokaneairports.net/",
    "note": "Not open yet; scheduled to open in spring 2029."
+  },
+  {
+   "airport": "PIH",
+   "network": "skyclub",
+   "name": "Delta Sky Club",
+   "location": "See the airport's website for the location",
+   "status": "open",
+   "source": "airport-site",
+   "sourceUrl": "https://www.iflypocatello.com/passenger-information/airline-information/flight-status/",
+   "note": "Found on the airport's website; confirm the details there."
   }
  ],
  "meta": {
   "changelog": [
+   {
+    "date": "2026-12-21",
+    "text": "Added from airport websites: PIH: Delta Sky Club."
+   },
    {
     "date": "2026-12-21",
     "text": "New United Club at SFO Terminal 2 (near Concourse D). Spokane's Escape Lounge isn't open until spring 2029. American will soon check oneworld status against the number on your booking."

@@ -478,6 +478,13 @@
   },
   {
    "airport": "SFO",
+   "network": "united_club",
+   "location": "Terminal 2, near Concourse D",
+   "status": "open",
+   "note": "New club with an outdoor terrace, opened December 15, 2026; open 5 a.m.–11 p.m."
+  },
+  {
+   "airport": "SFO",
    "location": "International Terminal G",
    "network": "polaris"
   },
@@ -1073,15 +1080,19 @@
    "airport": "GEG",
    "network": "amexpartner",
    "name": "Escape Lounge",
-   "location": "See the airport's website for the location",
-   "status": "open",
-   "source": "airport-site",
+   "location": "Concourse C, across from Gates C1–C2",
+   "status": "opening",
+   "source": "airport-site-verified",
    "sourceUrl": "https://spokaneairports.net/",
-   "note": "Found on the airport's website; confirm the details there."
+   "note": "Not open yet; scheduled to open in spring 2029."
   }
  ],
  "meta": {
   "changelog": [
+   {
+    "date": "2026-12-21",
+    "text": "New United Club at SFO Terminal 2 (near Concourse D). Spokane's Escape Lounge isn't open until spring 2029. American will soon check oneworld status against the number on your booking."
+   },
    {
     "date": "2026-12-18",
     "text": "Added from airport websites: GEG: Escape Lounge."
@@ -1151,7 +1162,7 @@
    "Delta One: from Jan 19, 2027, Delta One Basic fares lose lounge access; the app has no field to exclude a fare type for this network."
   ],
   "nextCheck": "Every Monday (full check on the first Monday of the month)",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-21",
   "updatedBy": "Weekly research"
  },
  "networks": {
@@ -1165,17 +1176,23 @@
    "guestsMembership": "Up to 2 guests or your immediate family.",
    "guestsStatus": "1 guest.",
    "name": "Admirals Club",
-   "notices": [],
+   "notices": [
+    "Coming soon: American will check oneworld lounge access against the frequent flyer number on your booking, not the card you show. Put the number with your status on the reservation. Start date not announced."
+   ],
    "operator": "American Airlines",
    "sources": [
     {
      "title": "American Airlines: Admirals Club access",
      "url": "https://www.aa.com/web/i18n/travel-info/clubs/admirals-club-access.html"
+    },
+    {
+     "title": "The Points Party: American checks oneworld status on your reservation",
+     "url": "https://thepointsparty.com/articles/american-oneworld-lounge-access-reservation-status"
     }
    ],
    "statusInternationalOnly": true,
    "unverified": [],
-   "verified": "2026-12-07",
+   "verified": "2026-12-21",
    "guestPolicies": {
     "membership": {
      "free": 2,
@@ -1590,16 +1607,22 @@
    "guestsEmerald": "1 guest flying oneworld with you.",
    "guestsPremium": "No guests.",
    "name": "Flagship Lounge",
-   "notices": [],
+   "notices": [
+    "Coming soon: American will check oneworld lounge access against the frequent flyer number on your booking, not the card you show. Put the number with your status on the reservation. Start date not announced."
+   ],
    "operator": "American Airlines",
    "sources": [
     {
      "title": "American Airlines: Flagship lounge",
      "url": "https://www.aa.com/web/i18n/travel-info/clubs/flagship-lounge.html"
+    },
+    {
+     "title": "The Points Party: American checks oneworld status on your reservation",
+     "url": "https://thepointsparty.com/articles/american-oneworld-lounge-access-reservation-status"
     }
    ],
    "unverified": [],
-   "verified": "2026-12-07",
+   "verified": "2026-12-21",
    "statusTiers": [
     "sapphire",
     "emerald"
@@ -2234,7 +2257,7 @@
     "Arrival access for members and cardholders (based on United's 2016 clarification)",
     "Star Alliance Gold from partner airlines on domestic United flights"
    ],
-   "verified": "2026-12-07",
+   "verified": "2026-12-21",
    "arrivalsForMembers": true,
    "guestsAllAccess": "Up to 2 adult guests, or 1 adult plus your children under 18 (All Access).",
    "guestPolicies": {

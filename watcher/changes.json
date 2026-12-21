@@ -12,6 +12,24 @@
    ],
    "removed": [],
    "note": "New lounges found on airport websites and added automatically. Check each is real and current, fill in the location, or remove it."
+  },
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-21T21:01Z",
+   "added": [
+    "Delta Medallion Lounge Access on Air France and KLM Excludes Schengen-Only Trips",
+    "Capital One Venture X or Chase Sapphire Reserve: Which Premium Card Should You Get?",
+    "American Puts New Winter Menus in Its Flagship Lounges and Admirals Clubs"
+   ],
+   "removed": [
+    "How the Chase Sapphire Reserve $300 Travel Credit Works and What Counts as Travel",
+    "JetBlue BlueHouse Lounge Passes Can Now Be Bought Online, Starting December 18, 2026",
+    "How to Get Into JetBlue BlueHouse Lounges at JFK and Boston, and What a Pass Costs"
+   ]
   }
  ]
 }

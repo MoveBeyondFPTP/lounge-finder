@@ -12,7 +12,7 @@ Pull or clone `MoveBeyondFPTP/lounge-finder` (branch `main`). Read `watcher/chan
 
 ## 3. Research
 - **Quick:** for each pending entry, decide whether it's a real change or page noise. Research only the networks behind real or unclear changes (`*guests` means every network's `guestPolicies`). Use the entry's url first, then official sources.
-- **Airport-website finds** (`source: "airport-site"`): confirm each lounge is real and current and fill in its location. Then set `source` to `airport-site-verified`, or remove the entry if it's wrong.
+- **Airport-website finds** (`source: "airport-site"`): confirm each lounge is real and current and fill in its location. Then set `source` to `airport-site-verified`, or remove the entry if it's wrong and add it to `watcher/airport_rejects.json` (`"CODE": ["network|Name"]`) so the nightly scan doesn't add it back.
 - **Priority Pass entries** with the location "See the Priority Pass app for the location": fill in the name and location.
 - **Full:** also research every network, every source the watcher marked `blocked` or `unreadable` (United's page needs this every month), and each network's `unverified` list.
 
@@ -26,6 +26,6 @@ What to check for each network: who gets in, entry windows and layovers, arrival
 - Validate the JSON, then set `watcher/changes.json` `pending` to `[]`.
 
 ## 5. Publish
-- Commit only `rules.json` and `watcher/changes.json` and push to `main`. If the push is rejected, pull with rebase first.
+- Commit only `rules.json`, `watcher/changes.json` and, if you rejected a find, `watcher/airport_rejects.json` and push to `main`. If the push is rejected, pull with rebase first.
 - If `rules.json` changed, also write it to the Claude-hosted copy: ArtifactData `set` on `rules/current` of https://claude.ai/artifact/AuQm6Jfgb2WL9TP51Ga5fx, pinned to the current version.
 - Post a short summary for the traveler. Schedule next Monday's reminder for 6:32 AM America/Denver.

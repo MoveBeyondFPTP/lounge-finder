@@ -17,6 +17,8 @@ RULES = os.path.join(HERE, "..", "rules.json")
 SITES = os.path.join(HERE, "airport_sites.json")
 SCAN = os.path.join(HERE, "airport_scan.json")
 CHANGES = os.path.join(HERE, "changes.json")
+# Finds the weekly review confirmed are wrong, so they are never added again: {"PIH": ["skyclub|Delta Sky Club"]}
+REJECTS = os.path.join(HERE, "airport_rejects.json")
 
 # Lounge brands the app has rules for. (Priority Pass, Capital One and Chase
 # lists are already complete from other sources, so they're not searched here.)
@@ -110,6 +112,7 @@ def main():
     sites = load(SITES, {})
     scan = load(SCAN, {"airports": {}})
     changes = load(CHANGES, {"pending": []})
+    rejects = {k: set(v) for k, v in load(REJECTS, {}).items() if not k.startswith("_")}
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     today = now[:10]
 
@@ -153,6 +156,7 @@ def main():
         # add new finds
         for (net, name), f in found.items():
             misses.pop(f"{net}|{name}", None)
+            if f"{net}|{name}" in rejects.get(c, ()): continue
             exists = any(l["airport"] == c and l["network"] == net and (l.get("name") or "") in ("", name) for l in lounges)
             if not exists:
                 lounges.append({"airport": c, "network": net, "name": name, "location": f["where"] or "See the airport's website for the location", "status": "open", "source": "airport-site", "sourceUrl": f["url"], "note": "Found on the airport's website; confirm the details there."})

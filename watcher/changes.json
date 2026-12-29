@@ -1,3 +1,50 @@
 {
- "pending": []
+ "pending": [
+  {
+   "source": "delta-skyclub-access",
+   "networks": [
+    "skyclub",
+    "deltaone"
+   ],
+   "url": "https://www.delta.com/us/en/delta-sky-club/access",
+   "detected": "2026-12-29T19:54Z",
+   "added": [
+    "Delta Sky Club",
+    "Executive Membership1",
+    "Individual Membership1",
+    "Delta Sky Club Lifetime Membership2"
+   ],
+   "removed": [
+    "Baggage",
+    "How to Get Medallion Status\u200b",
+    "Accessible Travel Services",
+    "Child & Infant Travel",
+    "DELTA SKY CLUB",
+    "Access and Policies",
+    "NUMBER OF GUESTS PERMITTED WHEN ACCESSING A DELTA SKY CLUB:",
+    "Delta Sky Club Executive Membership1, Go to footer note",
+    "Delta Sky Club Individual Membership1, Go to footer note, Go to footer note",
+    "Delta Sky Club Lifetime Membership2, Go to footer note, Go to footer note",
+    "Business Travel",
+    "Travel Agents",
+    "Message Us",
+    "Accessibility",
+    "Contract of Carriage"
+   ]
+  },
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2026-12-29T19:54Z",
+   "added": [
+    "New U.S. Airport Lounges on the Way, and Who Can Get In"
+   ],
+   "removed": [
+    "Delta Medallion Lounge Access on Air France and KLM Excludes Schengen-Only Trips"
+   ]
+  }
+ ]
 }

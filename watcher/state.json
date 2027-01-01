@@ -3,7 +3,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "ef1f9492b720173a",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 86,
   "networks": [
    "admirals"
@@ -15,7 +15,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "d2bef4cacd1fdc36",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 69,
   "networks": [
    "flagship"
@@ -27,7 +27,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "474089b43fabd331",
   "lastChanged": "2026-12-25T18:41Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 130,
   "networks": [
    "admirals",
@@ -40,7 +40,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "ff1868a63287a4ed",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 136,
   "networks": [
    "starpartner"
@@ -50,9 +50,9 @@
  },
  "airport-directory": {
   "baseline": "2026-10-26T03:15Z",
-  "hash": "283eb0bf53d60a2f",
-  "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "hash": "8ad8b03808ea26a0",
+  "lastChanged": "2027-01-01T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 368,
   "networks": [
    "prioritypass",
@@ -65,7 +65,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "3c555e13dca756b5",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 56,
   "networks": [
    "alaska"
@@ -90,7 +90,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "0bb42898f3779fce",
   "lastChanged": "2026-11-12T19:52Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 32,
   "networks": [
    "centurion",
@@ -103,7 +103,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "0e2fd7c499ee3ca1",
   "lastChanged": "2026-12-29T19:54Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 158,
   "networks": [
    "skyclub",
@@ -130,9 +130,9 @@
    "IAD: 3 listed in the app, 2 on the source",
    "ORD: 3 listed in the app, 1 on the source"
   ],
-  "hash": "2fa6f2e6a52c879f",
-  "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "hash": "bd57e7914d8bdbbf",
+  "lastChanged": "2027-01-01T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 263,
   "networks": [
    "prioritypass"
@@ -142,9 +142,9 @@
  },
  "sapphire-lounges": {
   "baseline": "2026-10-26T03:15Z",
-  "hash": "5c6392dadcad0e65",
-  "lastChanged": "2026-12-29T19:54Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "hash": "e17ba5d4a674c89b",
+  "lastChanged": "2027-01-01T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 56,
   "networks": [
    "sapphire"
@@ -153,7 +153,7 @@
   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access"
  },
  "united-club-access": {
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "networks": [
    "united_club",
    "polaris"
@@ -166,7 +166,7 @@
   "baseline": "2026-10-26T03:15Z",
   "hash": "4f924f27b562a750",
   "lastChanged": "2026-10-26T03:17Z",
-  "lastChecked": "2026-12-31T19:48Z",
+  "lastChecked": "2027-01-01T19:48Z",
   "lines": 114,
   "networks": [
    "united_club",

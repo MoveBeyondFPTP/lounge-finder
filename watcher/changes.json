@@ -45,6 +45,51 @@
    "removed": [
     "Delta Medallion Lounge Access on Air France and KLM Excludes Schengen-Only Trips"
    ]
+  },
+  {
+   "source": "pp-us-venues",
+   "networks": [
+    "prioritypass"
+   ],
+   "url": "https://thepointsparty.com/loyalty-programs/lounges/priority-pass",
+   "detected": "2027-01-01T19:48Z",
+   "added": [
+    "\u00a9 Points Party 2027. All rights reserved."
+   ],
+   "removed": [
+    "\u00a9 Points Party 2026. All rights reserved."
+   ]
+  },
+  {
+   "source": "airport-directory",
+   "networks": [
+    "prioritypass",
+    "amexpartner"
+   ],
+   "url": "https://thepointsparty.com/loyalty-programs/lounges/airports",
+   "detected": "2027-01-01T19:48Z",
+   "added": [
+    "\u00a9 Points Party 2027. All rights reserved."
+   ],
+   "removed": [
+    "\u00a9 Points Party 2026. All rights reserved."
+   ]
+  },
+  {
+   "source": "sapphire-lounges",
+   "networks": [
+    "sapphire"
+   ],
+   "url": "https://thepointsparty.com/articles/chase-sapphire-lounges-locations-hours-access",
+   "detected": "2027-01-01T19:48Z",
+   "added": [
+    "Chase Sapphire Reserve WHOOP Offer: $69 Back on a $69 Purchase Through May 31, 2027",
+    "Korean Air Lounges at Seoul Incheon: Who Gets In and What's Inside"
+   ],
+   "removed": [
+    "New U.S. Airport Lounges on the Way, and Who Can Get In",
+    "Spokane Airport Will Get Its First Passenger Lounge, an Escape Lounge, in 2029"
+   ]
   }
  ]
 }
